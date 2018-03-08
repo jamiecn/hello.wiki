@@ -1,4 +1,4 @@
-![](https://www.thomas-krenn.com/de/wikiDE/images/thumb/e/e0/Linux-storage-stack-diagram_v4.10.png/400px-Linux-storage-stack-diagram_v4.10.png)
+![](https://upload.wikimedia.org/wikipedia/commons/3/30/IO_stack_of_the_Linux_kernel.svg)
 
 1) Application processes: open devices and perform read/write syscalls from user space
 
