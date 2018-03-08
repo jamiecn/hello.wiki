@@ -1,3 +1,5 @@
+![](https://www.thomas-krenn.com/de/wikiDE/images/thumb/e/e0/Linux-storage-stack-diagram_v4.10.png/400px-Linux-storage-stack-diagram_v4.10.png)
+
 1) Application processes: open devices and perform read/write syscalls from user space
 
 int fd = open(filename, flags)
