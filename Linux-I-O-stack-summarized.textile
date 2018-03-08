@@ -274,3 +274,5 @@ Scsi_Host = scsi_host_alloc(scsi_host_template)
 scsi_add_host(Scsi_Host)
 scsi_scan_host
 queuecommand
+
+from https://jlmedina123.wordpress.com/2015/03/19/linux-io-stack-summarized/
