@@ -11,3 +11,6 @@
 
 # 异步非阻塞
 ![](https://www.ibm.com/developerworks/cn/linux/l-async/figure5.gif)
+
+
+from https://www.ibm.com/developerworks/cn/linux/l-async/
